@@ -1,0 +1,1 @@
+This project predicts customer churn (whether a customer will leave a service) using machine learning and provides a simple web interface for interaction. It combines data preprocessing, model training, and deployment into a complete end-to-end solution.
